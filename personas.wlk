@@ -1,4 +1,5 @@
 import cosas.*
+import bolichito.*
 
 object rosa {
   method leGusta(unaCosa) {

@@ -12,6 +12,10 @@ object remera {
   method material(){
     return lino
   } 
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
+  }
 }
 
 object pelota {
@@ -27,6 +31,10 @@ object pelota {
   method material(){
     return cuero
   } 
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
+  }
 }
 
 object biblioteca {
@@ -41,6 +49,10 @@ object biblioteca {
 
   method material() {
     return madera
+  }
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
   }
 }
 
@@ -63,6 +75,10 @@ object munieco {
     method cambiarPeso(nuevoPeso) {
       peso = nuevoPeso
     }
+
+    method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
+  }
 }
 
 object placa {
@@ -89,6 +105,10 @@ object placa {
   method material() {
     return cobre
   }
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
+  }
 }
 
 object arito {
@@ -103,6 +123,10 @@ object arito {
 
   method material() {
     return cobre
+  }
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
   }
 }
 
@@ -124,6 +148,10 @@ object banquito {
   method material() {
     return madera
   }
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
+  }
 }
 
 object cajita {
@@ -138,6 +166,10 @@ object cajita {
 
   method material() {
     return cobre
+  }
+
+  method esDeMaterialQUeBrilla() {
+    return self.material().esBrillante()
   }
 }
 
